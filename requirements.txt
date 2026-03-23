@@ -1,0 +1,8 @@
+numpy
+torch
+torchvision
+pillow
+requests
+jupyter
+tqdm
+pandas
